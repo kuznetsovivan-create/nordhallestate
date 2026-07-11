@@ -1,3 +1,6 @@
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? ''
+const localImage = (path: string) => `${basePath}${path}`
+
 export const siteImages = {
   aboutTeam:
     'https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=82',
@@ -19,51 +22,35 @@ export const siteImages = {
 
 export const projectImages = {
   holte: {
-    exterior:
-      'https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=82',
-    interior:
-      'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=82',
+    exterior: localImage('/images/projects/holte-exterior.jpg'),
+    interior: localImage('/images/projects/holte-interior.jpg'),
   },
   laine: {
-    exterior:
-      'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1800&q=82',
-    interior:
-      'https://images.unsplash.com/photo-1600607687644-c7171b42498b?auto=format&fit=crop&w=1800&q=82',
+    exterior: localImage('/images/projects/laine-exterior.jpg'),
+    interior: localImage('/images/projects/laine-interior.jpg'),
   },
   mere: {
-    exterior:
-      'https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1800&q=82',
-    terrace:
-      'https://images.unsplash.com/photo-1600566753151-384129cf4e3e?auto=format&fit=crop&w=1800&q=82',
+    exterior: localImage('/images/projects/mere-exterior-v2.png'),
+    interior: localImage('/images/projects/mere-interior-v2.png'),
   },
   skov: {
-    exterior:
-      'https://images.unsplash.com/photo-1605276374104-dee2a0ed3cd6?auto=format&fit=crop&w=1800&q=82',
-    interior:
-      'https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1800&q=82',
+    exterior: localImage('/images/projects/skov-exterior.jpg'),
+    interior: localImage('/images/projects/skov-interior.jpg'),
   },
   aster: {
-    exterior:
-      'https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1800&q=82',
-    interior:
-      'https://images.unsplash.com/photo-1600607688969-a5bfcd646154?auto=format&fit=crop&w=1800&q=82',
+    exterior: localImage('/images/projects/aster-exterior.jpg'),
+    interior: localImage('/images/projects/aster-interior.jpg'),
   },
   noir: {
-    exterior:
-      'https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?auto=format&fit=crop&w=1800&q=82',
-    interior:
-      'https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=1800&q=82',
+    exterior: localImage('/images/projects/noir-exterior.jpg'),
+    interior: localImage('/images/projects/noir-interior.jpg'),
   },
   aqua: {
-    exterior:
-      'https://images.unsplash.com/photo-1572120360610-d971b9d7767c?auto=format&fit=crop&w=1800&q=82',
-    spa:
-      'https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1800&q=82',
+    exterior: localImage('/images/projects/aqua-exterior-v2.png'),
+    spa: localImage('/images/projects/aqua-spa-v2.png'),
   },
   hof: {
-    exterior:
-      'https://images.unsplash.com/photo-1600607688066-890987f18a86?auto=format&fit=crop&w=1800&q=82',
-    bedroom:
-      'https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=1800&q=82',
+    exterior: localImage('/images/projects/hof-exterior.jpg'),
+    bedroom: localImage('/images/projects/hof-bedroom.jpg'),
   },
 } as const
