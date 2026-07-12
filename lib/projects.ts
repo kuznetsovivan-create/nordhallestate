@@ -45,6 +45,8 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.holte.exterior, alt: 'Фасад резиденции HOLTE на закате' },
       { src: projectImages.holte.interior, alt: 'Гостиная резиденции HOLTE с камином и панорамными окнами' },
+      { src: projectImages.holte.garden, alt: 'Резиденция HOLTE с видом на террасу и берёзовый сад' },
+      { src: projectImages.holte.living, alt: 'Гостиная резиденции HOLTE с видом на берёзовый участок' },
     ],
     featured: true,
   },
@@ -73,6 +75,8 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.laine.exterior, alt: 'Фасад одноэтажного дома LAINE в сосновом лесу' },
       { src: projectImages.laine.interior, alt: 'Минималистичный интерьер дома LAINE' },
+      { src: projectImages.laine.terrace, alt: 'Терраса дома LAINE среди сосен' },
+      { src: projectImages.laine.living, alt: 'Кухня-гостиная дома LAINE с видом на лес' },
     ],
     featured: true,
   },
@@ -101,35 +105,10 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.mere.exterior, alt: 'Лесная резиденция MERE в Павлово в вечернем свете' },
       { src: projectImages.mere.interior, alt: 'Гостиная резиденции MERE с камином и видом на берёзовый сад' },
+      { src: projectImages.mere.terrace, alt: 'Терраса резиденции MERE в вечернем лесу' },
+      { src: projectImages.mere.bedroom, alt: 'Спальня резиденции MERE с видом на берёзовый лес' },
     ],
     featured: true,
-  },
-  {
-    slug: 'skov',
-    name: 'Барнхаус SKOV',
-    location: 'Новорижское шоссе',
-    area: '340 м²',
-    year: '2023',
-    style: 'Барнхаус премиум',
-    floors: '1 этаж + антресоль',
-    bedrooms: 3,
-    bathrooms: 3,
-    features: [
-      'Второй свет 7 метров',
-      'Стеклянный торец во всю высоту',
-      'Подвесной камин',
-      'Фальцевая кровля и фасад',
-    ],
-    materials: ['Фальцованный металл', 'Дуб', 'Стекло', 'Чёрная сталь'],
-    shortDescription:
-      'Чёрный фальцевый объём с полностью стеклянным торцом — классическая форма амбара в премиальном исполнении.',
-    description:
-      'SKOV доказывает, что барнхаус может быть архитектурой, а не типологией из каталога. Простая двускатная форма собрана из точных деталей: скрытые водостоки, единая плоскость кровли и фасада, стеклянный торец высотой семь метров. Внутри — один большой объём с антресолью, подвесным камином и кухней, спрятанной в дубовый шкаф-нишу. Дом построен за 11 месяцев.',
-    cover: projectImages.skov.exterior,
-    gallery: [
-      { src: projectImages.skov.exterior, alt: 'Чёрный барнхаус SKOV со светящимся стеклянным торцом' },
-      { src: projectImages.skov.interior, alt: 'Интерьер барнхауса SKOV со вторым светом' },
-    ],
   },
   {
     slug: 'aster',
@@ -156,33 +135,8 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.aster.exterior, alt: 'Фасад семейной резиденции ASTER вечером' },
       { src: projectImages.aster.interior, alt: 'Кухня-столовая резиденции ASTER с ореховыми фасадами' },
-    ],
-  },
-  {
-    slug: 'noir',
-    name: 'Резиденция NOIR',
-    location: 'Барвиха',
-    area: '590 м²',
-    year: '2024',
-    style: 'Тёмная архитектура',
-    floors: '2 этажа',
-    bedrooms: 5,
-    bathrooms: 5,
-    features: [
-      'Фасад из обожжённого дерева',
-      'Внутренний двор с водной гладью',
-      'Скрытые входные группы',
-      'Полная приватность от соседей',
-    ],
-    materials: ['Обожжённое дерево', 'Тёмный бетон', 'Дымчатое стекло', 'Бронза'],
-    shortDescription:
-      'Резиденция-тень в Барвихе: обожжённое дерево, тёмный бетон и тёплый свет из глубины дома.',
-    description:
-      'Заказчик NOIR попросил дом, который «не видно с дороги и не хочется покидать». Фасады из обожжённого дерева по японской технологии шо-суги-бан почти растворяются среди сосен, а вся жизнь дома развёрнута внутрь — к приватному двору с водной гладью. Интерьер продолжает архитектуру: тёмные панели, кожа, дымчатое стекло и точечный тёплый свет. Периметр участка решён ландшафтом, а не забором.',
-    cover: projectImages.noir.exterior,
-    gallery: [
-      { src: projectImages.noir.exterior, alt: 'Тёмный фасад резиденции NOIR в сумерках' },
-      { src: projectImages.noir.interior, alt: 'Тёмная гостиная резиденции NOIR с кожаным диваном' },
+      { src: projectImages.aster.garden, alt: 'Фасад резиденции ASTER и регулярный сад поздней осенью' },
+      { src: projectImages.aster.dining, alt: 'Парадная столовая резиденции ASTER' },
     ],
   },
   {
@@ -210,6 +164,8 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.aqua.exterior, alt: 'Резиденция AQUA с wellness-крылом среди сосен' },
       { src: projectImages.aqua.spa, alt: 'Зимний SPA-интерьер резиденции AQUA с сауной и купелью' },
+      { src: projectImages.aqua.winter, alt: 'Резиденция AQUA и wellness-крыло зимой' },
+      { src: projectImages.aqua.wellness, alt: 'Зона отдыха wellness-крыла резиденции AQUA' },
     ],
   },
   {
@@ -237,6 +193,8 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.hof.exterior, alt: 'Внутренний двор дома HOF с японским клёном' },
       { src: projectImages.hof.bedroom, alt: 'Спальня дома HOF с выходом во внутренний двор' },
+      { src: projectImages.hof.courtyard, alt: 'Внутренний двор дома HOF осенью' },
+      { src: projectImages.hof.study, alt: 'Кабинет дома HOF с видом во внутренний двор' },
     ],
   },
 ]
