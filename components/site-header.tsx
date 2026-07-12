@@ -7,6 +7,8 @@ import { Menu, X } from 'lucide-react'
 import { navigation, company } from '@/lib/company'
 import { cn } from '@/lib/utils'
 
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? ''
+
 export function SiteHeader() {
   const [scrolled, setScrolled] = useState(false)
   const [open, setOpen] = useState(false)
@@ -40,7 +42,15 @@ export function SiteHeader() {
       )}
     >
       <div className="mx-auto flex h-20 max-w-7xl items-center justify-between px-6 lg:px-10">
-        <Link href="/" className="flex items-baseline gap-2" aria-label="NORDHALL Estate — на главную">
+        <Link href="/" className="flex items-center gap-3" aria-label="NORDHALL Estate — на главную">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={`${basePath}/images/brand/nordhall-mark.png`}
+            alt=""
+            width={36}
+            height={36}
+            className="size-9 shrink-0"
+          />
           <span className="font-serif text-2xl font-medium tracking-[0.18em] text-foreground">NORDHALL</span>
           <span className="text-[10px] uppercase tracking-[0.35em] text-primary">Estate</span>
         </Link>
