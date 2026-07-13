@@ -16,7 +16,7 @@ export default function HomePage() {
 
   return (
     <>
-      <Hero videoSrc={`${basePath}/videos/hero-motion.mp4`} />
+      <Hero videoSrc={`${basePath}/videos/hero.mp4`} />
 
       {/* Manifesto */}
       <section className="border-t border-border">

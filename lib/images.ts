@@ -24,37 +24,25 @@ export const projectImages = {
   holte: {
     exterior: localImage('/images/projects/holte-exterior.jpg'),
     interior: localImage('/images/projects/holte-interior.jpg'),
-    garden: localImage('/images/projects/holte-garden-v2.png'),
-    living: localImage('/images/projects/holte-living-v2.png'),
   },
   laine: {
     exterior: localImage('/images/projects/laine-exterior.jpg'),
     interior: localImage('/images/projects/laine-interior.jpg'),
-    terrace: localImage('/images/projects/laine-terrace-v2.png'),
-    living: localImage('/images/projects/laine-living-v2.png'),
   },
   mere: {
-    exterior: localImage('/images/projects/mere-exterior-v2.png'),
-    interior: localImage('/images/projects/mere-interior-v2.png'),
-    terrace: localImage('/images/projects/mere-terrace-v3.png'),
-    bedroom: localImage('/images/projects/mere-bedroom-v3.png'),
+    exterior: localImage('/images/projects/mere-exterior.jpg'),
+    interior: localImage('/images/projects/mere-terrace.jpg'),
   },
   aster: {
     exterior: localImage('/images/projects/aster-exterior.jpg'),
     interior: localImage('/images/projects/aster-interior.jpg'),
-    garden: localImage('/images/projects/aster-garden-v2.png'),
-    dining: localImage('/images/projects/aster-dining-v2.png'),
   },
   aqua: {
-    exterior: localImage('/images/projects/aqua-exterior-v2.png'),
-    spa: localImage('/images/projects/aqua-spa-v2.png'),
-    winter: localImage('/images/projects/aqua-winter-v3.png'),
-    wellness: localImage('/images/projects/aqua-wellness-v3.png'),
+    exterior: localImage('/images/projects/aqua-exterior.jpg'),
+    spa: localImage('/images/projects/aqua-spa.jpg'),
   },
   hof: {
     exterior: localImage('/images/projects/hof-exterior.jpg'),
     bedroom: localImage('/images/projects/hof-bedroom.jpg'),
-    courtyard: localImage('/images/projects/hof-courtyard-v2.png'),
-    study: localImage('/images/projects/hof-study-v2.png'),
   },
 } as const

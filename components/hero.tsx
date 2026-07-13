@@ -3,25 +3,33 @@
 import Link from 'next/link'
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowDown } from 'lucide-react'
+import { siteImages } from '@/lib/images'
 
 export function Hero({ videoSrc }: { videoSrc?: string }) {
   const shouldReduceMotion = useReducedMotion()
+  const showVideo = videoSrc && !shouldReduceMotion
 
   return (
     <section className="relative flex min-h-[100svh] items-end overflow-hidden">
-      <div className="absolute inset-0 bg-background">
-        {videoSrc && (
+      <div className="absolute inset-0">
+        {showVideo ? (
           <video
             className="size-full object-cover"
             autoPlay
-            loop
             muted
             playsInline
-            preload="auto"
+            poster={siteImages.og}
             aria-hidden="true"
           >
             <source src={videoSrc} type="video/mp4" />
           </video>
+        ) : (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img
+            src={siteImages.og}
+            alt="Резиденция NORDHALL Estate среди сосен в сумерках"
+            className="size-full object-cover"
+          />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-background/20" />
       </div>

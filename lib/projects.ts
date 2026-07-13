@@ -45,8 +45,6 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.holte.exterior, alt: 'Фасад резиденции HOLTE на закате' },
       { src: projectImages.holte.interior, alt: 'Гостиная резиденции HOLTE с камином и панорамными окнами' },
-      { src: projectImages.holte.garden, alt: 'Резиденция HOLTE с видом на террасу и берёзовый сад' },
-      { src: projectImages.holte.living, alt: 'Гостиная резиденции HOLTE с видом на берёзовый участок' },
     ],
     featured: true,
   },
@@ -75,8 +73,6 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.laine.exterior, alt: 'Фасад одноэтажного дома LAINE в сосновом лесу' },
       { src: projectImages.laine.interior, alt: 'Минималистичный интерьер дома LAINE' },
-      { src: projectImages.laine.terrace, alt: 'Терраса дома LAINE среди сосен' },
-      { src: projectImages.laine.living, alt: 'Кухня-гостиная дома LAINE с видом на лес' },
     ],
     featured: true,
   },
@@ -103,10 +99,8 @@ export const projects: Project[] = [
       'MERE построена на тихом лесном участке в Павлово. Архитектура намеренно сдержанная: тёмное дерево и графитовый металл собирают дом в единый объём, а тёплая подсветка делает его частью вечернего сада. Гостиная с камином, столовая и крытая терраса ориентированы на сосны и берёзы; приватные спальни вынесены в отдельное крыло. Панорамное остекление, приточная вентиляция с рекуперацией и продуманное освещение обеспечивают комфорт в любой сезон.',
     cover: projectImages.mere.exterior,
     gallery: [
-      { src: projectImages.mere.exterior, alt: 'Лесная резиденция MERE в Павлово в вечернем свете' },
-      { src: projectImages.mere.interior, alt: 'Гостиная резиденции MERE с камином и видом на берёзовый сад' },
-      { src: projectImages.mere.terrace, alt: 'Терраса резиденции MERE в вечернем лесу' },
-      { src: projectImages.mere.bedroom, alt: 'Спальня резиденции MERE с видом на берёзовый лес' },
+      { src: projectImages.mere.exterior, alt: 'Дом MERE на лесном участке' },
+      { src: projectImages.mere.interior, alt: 'Терраса дома MERE' },
     ],
     featured: true,
   },
@@ -135,8 +129,6 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.aster.exterior, alt: 'Фасад семейной резиденции ASTER вечером' },
       { src: projectImages.aster.interior, alt: 'Кухня-столовая резиденции ASTER с ореховыми фасадами' },
-      { src: projectImages.aster.garden, alt: 'Фасад резиденции ASTER и регулярный сад поздней осенью' },
-      { src: projectImages.aster.dining, alt: 'Парадная столовая резиденции ASTER' },
     ],
   },
   {
@@ -162,10 +154,8 @@ export const projects: Project[] = [
       'AQUA — большая семейная резиденция на сосновом участке Рублёво-Успенского направления. Основной дом из светлого известняка соединён с wellness-крылом тёплой галереей: там расположены сауна, купель и зона отдыха с видом на зимний сад. Панорамная гостиная открывается к ландшафту, а крытая летняя кухня продолжает сценарий дома в тёплое время года. Натуральный камень, дуб и бронза подобраны так, чтобы архитектура одинаково убедительно выглядела в снег, дождь и летний вечер.',
     cover: projectImages.aqua.exterior,
     gallery: [
-      { src: projectImages.aqua.exterior, alt: 'Резиденция AQUA с wellness-крылом среди сосен' },
-      { src: projectImages.aqua.spa, alt: 'Зимний SPA-интерьер резиденции AQUA с сауной и купелью' },
-      { src: projectImages.aqua.winter, alt: 'Резиденция AQUA и wellness-крыло зимой' },
-      { src: projectImages.aqua.wellness, alt: 'Зона отдыха wellness-крыла резиденции AQUA' },
+      { src: projectImages.aqua.exterior, alt: 'Резиденция AQUA среди сосен' },
+      { src: projectImages.aqua.spa, alt: 'SPA-интерьер резиденции AQUA' },
     ],
   },
   {
@@ -193,8 +183,6 @@ export const projects: Project[] = [
     gallery: [
       { src: projectImages.hof.exterior, alt: 'Внутренний двор дома HOF с японским клёном' },
       { src: projectImages.hof.bedroom, alt: 'Спальня дома HOF с выходом во внутренний двор' },
-      { src: projectImages.hof.courtyard, alt: 'Внутренний двор дома HOF осенью' },
-      { src: projectImages.hof.study, alt: 'Кабинет дома HOF с видом во внутренний двор' },
     ],
   },
 ]
