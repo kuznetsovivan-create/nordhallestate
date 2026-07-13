@@ -1,35 +1,35 @@
 'use client'
 
 import Link from 'next/link'
+import { useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowDown } from 'lucide-react'
-import { siteImages } from '@/lib/images'
 
 export function Hero({ videoSrc }: { videoSrc?: string }) {
   const shouldReduceMotion = useReducedMotion()
-  const showVideo = videoSrc && !shouldReduceMotion
+  const [videoLoaded, setVideoLoaded] = useState(false)
 
   return (
     <section className="relative flex min-h-[100svh] items-end overflow-hidden">
-      <div className="absolute inset-0">
-        {showVideo ? (
+      <div className="absolute inset-0 bg-black">
+        {videoSrc && (
           <video
-            className="size-full object-cover"
+            className={`size-full object-cover transition-opacity duration-500 ${videoLoaded ? 'opacity-100' : 'opacity-0'}`}
             autoPlay
+            loop
             muted
             playsInline
-            poster={siteImages.og}
+            preload="auto"
             aria-hidden="true"
+            onLoadedData={() => setVideoLoaded(true)}
           >
             <source src={videoSrc} type="video/mp4" />
           </video>
-        ) : (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img
-            src={siteImages.og}
-            alt="Резиденция NORDHALL Estate среди сосен в сумерках"
-            className="size-full object-cover"
-          />
+        )}
+        {!videoLoaded && (
+          <div className="absolute inset-0 flex items-center justify-center" role="status" aria-label="Загрузка видео">
+            <div className="size-9 animate-spin rounded-full border-2 border-primary/30 border-t-primary" />
+          </div>
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-background/20" />
       </div>
